@@ -184,13 +184,13 @@
         .chat-toggle {
             width: 60px;
             height: 60px;
-            background: #7A4B2A;
+            background: #ffffff;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            box-shadow: 0 4px 15px rgba(122, 75, 42, 0.3);
+            box-shadow: 0 4px 15px rgb(214, 201, 192);
             transition: all 0.3s ease;
             border: none;
             color: white;
@@ -199,7 +199,7 @@
         
         .chat-toggle:hover {
             transform: scale(1.05);
-            background: #5C3A1F;
+            background: #9c9086;
         }
         
         .chat-container {
@@ -709,28 +709,28 @@
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
-                         <img src="C:\xampp\htdocs\yaatra\icons\prayer.png.png" class="icon">
+                         <img src="icons\prayer.png.png" class="icon">
                     </div>
                     <h3>Spiritual Guidance</h3>
                     <p>Expertly curated itineraries with authentic spiritual experiences and local priests.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <img src="C:\xampp\htdocs\yaatra\icons\secure.png" class="icon">
+                        <img src="icons\secure.png" class="icon">
                     </div>
                     <h3>Safe & Secure</h3>
                     <p>24/7 dedicated support, insured travels, and verified accommodations.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <img src="C:\xampp\htdocs\yaatra\icons\bestprice.png" class="icon">
+                        <img src="icons\bestprice.png" class="icon">
                     </div>
                     <h3>Best Price Guarantee</h3>
                     <p>Transparent pricing with no hidden costs. Best rates for yatra packages.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <img src="C:\xampp\htdocs\yaatra\icons\trusted.png" class="icon">
+                        <img src="icons\trusted.png" class="icon">
                     </div>
                     <h3>Trusted by Many</h3>
                     <p>Thousands of pilgrims trust Yaatra for their sacred journeys every year.</p>
@@ -826,13 +826,13 @@
     <!-- Chat Widget -->
     <div class="chat-widget">
 <button class="chat-toggle" id="chatToggle">
-    <img src="C:\xampp\htdocs\yaatra\icons\chat.png" class="icon">
+    <img src="icons\chat.png" class="icon">
 </button>
         <div class="chat-container" id="chatContainer">
             <div class="chat-header">
                 <h4><i class="fas fa-hands-praying"></i> Yaatra Assistant</h4>
                <button class="chat-close" id="chatClose">
-    <img src="icons/close.png" class="icon">
+    <img src="icons/closed.png" class="icon">
 </button>
             </div>
             <div class="chat-messages" id="chatMessages">
@@ -853,10 +853,10 @@
 
     <script>
         const tripsData = [
-            { id: 1, name: "Kedarnath Yatra", price: 6999, originalPrice: 8999, duration: "5 Days", image: "https://wallpaperaccess.com/full/8931924.jpg", description: "High-altitude Himalayan shrine, mystical Jyotirlinga amidst snow peaks." },
-            { id: 2, name: "Vaishno Devi", price: 4499, originalPrice: 5499, duration: "3 Days", image: "https://blog.lemontreehotels.com/wp-content/uploads/2025/02/Things-to-Pack-for-Vaishno-Devi-Trip.jpg", description: "Cave shrine in Trikuta Mountains — the journey of faith and devotion." },
-            { id: 4, name: "Rameswaram", price: 5299, originalPrice: 6299, duration: "4 Days", image: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&auto=format", description: "Sacred Ramanathaswamy temple & pristine Pamban bridge views." },
-            { id: 5, name: "Varanasi Ghats", price: 3799, originalPrice: 4799, duration: "3 Days", image: "https://images.unsplash.com/photo-1561361058-c24cecae35ca?w=600&auto=format", description: "Spiritual capital of India — Ganga Aarti & timeless divinity." },
+            { id: 1, name: "Kedarnath Yatra", price: 6999, originalPrice: 8999, duration: "5 Days", image: "images/amarnath.jpg", description: "High-altitude Himalayan shrine, mystical Jyotirlinga amidst snow peaks." },
+            { id: 2, name: "Vaishno Devi", price: 4499, originalPrice: 5499, duration: "3 Days", image: "images/Vaishno-Devi.jpg", description: "Cave shrine in Trikuta Mountains — the journey of faith and devotion." },
+            { id: 4, name: "Rameswaram", price: 5299, originalPrice: 6299, duration: "4 Days", image: "images/rameshwaram.jpg", description: "Sacred Ramanathaswamy temple & pristine Pamban bridge views." },
+            { id: 5, name: "Varanasi Ghats", price: 3799, originalPrice: 4799, duration: "3 Days", image: "images/varansi.jpg", description: "Spiritual capital of India — Ganga Aarti & timeless divinity." },
           
         ];
 

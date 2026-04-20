@@ -8,7 +8,7 @@ const tripsData = [
         category: "medium", 
         duration: "5 Days",
         // Direct link to Kedarnath-style Himalayan temple
-        image: "C:\\xampp\\htdocs\\yaatra\\kedharnath.jpg", 
+        image: "images\\kedharnath.jpg", 
         description: "High-altitude Himalayan shrine, mystical Jyotirlinga amidst snow peaks. Includes helicopter option and VIP darshan." 
     },
     { 
@@ -19,7 +19,7 @@ const tripsData = [
         category: "low", 
         duration: "3 Days",
         // Trikuta Mountains / Shrine view
-        image: "C:\\xampp\\htdocs\\yaatra\\Vaishno-Devi.jpg", 
+        image: "images\\Vaishno-Devi.jpg", 
         description: "Cave shrine in Trikuta Mountains — the journey of faith and devotion. Includes accommodation and meals." 
     },
     { 
@@ -30,7 +30,7 @@ const tripsData = [
         category: "high", 
         duration: "6 Days",
         // Snowy Kashmir Valley / Cave route
-        image: "C:\\xampp\\htdocs\\yaatra\\amarnath.jpg", 
+        image: "images\\amarnath.jpg", 
         description: "Ice Shivlingam, annual pilgrimage through stunning Kashmir valleys. Includes pony/yatri service and helicopter options." 
     },
     { 
@@ -41,7 +41,7 @@ const tripsData = [
         category: "medium", 
         duration: "4 Days",
         // Sea Bridge / South Indian Temple
-        image: "C:\\xampp\\htdocs\\yaatra\\rameshwaram.jpg", 
+        image: "images\\rameshwaram.jpg", 
         description: "Sacred Ramanathaswamy temple & pristine Pamban bridge views. Includes temple visits and local sightseeing." 
     },
     { 
@@ -52,7 +52,7 @@ const tripsData = [
         category: "low", 
         duration: "3 Days",
         // Evening Ganga Aarti
-        image: "C:\\xampp\\htdocs\\yaatra\\varansi.jpg", 
+        image: "images\\varansi.jpg", 
         description: "Spiritual capital of India — Ganga Aarti & timeless divinity. Includes boat ride and temple visits." 
     },
     { 
@@ -63,7 +63,7 @@ const tripsData = [
         category: "low", 
         duration: "3 Days",
         // South Indian Temple Gopuram
-        image: "C:\\xampp\\htdocs\\yaatra\\tirupati.jpg", 
+        image: "images\\tirupati.jpg", 
         description: "Venkateswara temple, Seven Hills, ultimate divine destination. Includes special entry darshan and accommodation." 
     },
     { 
@@ -74,7 +74,7 @@ const tripsData = [
         category: "high", 
         duration: "12 Days",
         // Scenic Himalayan Peaks
-        image: "C:\\xampp\\htdocs\\yaatra\\chardham.jpg", 
+        image: "images\\chardham.jpg", 
         description: "Complete circuit of Yamunotri, Gangotri, Kedarnath, Badrinath. 12 days complete package with all arrangements." 
     },
     { 
@@ -85,7 +85,7 @@ const tripsData = [
         category: "low", 
         duration: "2 Days",
         // Spiritual / Devotional setting
-        image: "C:\\xampp\\htdocs\\yaatra\\shirdi.jpg", 
+        image: "images\\shirdi.jpg", 
         description: "Visit the holy shrine of Sai Baba in Shirdi. Includes aarti passes, accommodation and meals." 
     }
 ];
